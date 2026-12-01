@@ -1,9 +1,9 @@
 ---
 name: closing-speaker
-description: "Use when asked to use Closing Speaker or 四辩, or when drafting, revising, compressing, or auditing an academic Abstract/摘要 or Conclusion/结论 from manuscript materials, especially when findings are buried in lists of terms or numbers or the paper's value is unclear."
+description: "Use when asked to use Closing Speaker or 四辩, or when drafting, revising, compressing, or auditing academic Highlights/投稿亮点, an Abstract/摘要, or a Conclusion/结论 from manuscript materials, especially when findings are buried in lists of terms or numbers or the paper's value is unclear."
 ---
 
-# Closing Speaker（四辩）：摘要与结论
+# Closing Speaker（四辩）
 
 ## User manuscript style
 
@@ -12,18 +12,19 @@ description: "Use when asked to use Closing Speaker or 四辩, or when drafting,
 - Keep editing labels such as `疑问句转陈述句` out of the finished manuscript. Deliver the revised wording directly; put any requested explanation outside the manuscript.
 - Before delivery, check the authored prose for whole-word first-person forms and question-form sentences or headings, including `?` and `？`. Preserve verbatim quotations, reviewer comments, verified reference or official titles, code, mathematical notation and formal names such as `Weibull`. Internal planning questions and necessary questions to the user remain available. Apply these conventions over conflicting generic voice advice in imported references or templates.
 
-从正文证据中提炼“本文回答了什么问题、发现了什么、带来什么价值”，分别组织为 Abstract 或 Conclusion。先判断用户要求的章节和操作；只处理授权范围。摘要与结论共用证据和核心认识，按各自篇幅与功能选材，避免逐句复制。
+从正文证据中提炼“本文回答了什么问题、发现了什么、带来什么价值”，按任务组织为 Highlights、Abstract 或 Conclusion。先判断用户要求的章节和操作；只处理授权范围。三类文本共用论文证据，按各自的用途和篇幅选材，避免逐句复制。
 
 ## 模式与参考文件
 
 | 用户任务 | 执行方式 |
 | --- | --- |
+| 撰写、提炼或修改投稿 Highlights（论文亮点） | 读取[作者选定的 Highlights 范式与英文原例](references/highlights-protocol.md)，按当前稿件证据和目标期刊要求交付亮点。 |
 | 写、修改或压缩摘要 | 完整读取 [摘要写作流程](references/abstract-protocol.md) 和 [摘要一致性核对](references/consistency-audit.md)，按摘要模式执行。 |
 | 核查现有摘要 | 完整读取 [摘要一致性核对](references/consistency-audit.md)，优先给出证据位置与最小修改建议；未要求重写时保留有依据的原文。 |
 | 写、实质修改或评估结论 | 完整读取 [结论写作流程](references/conclusion-protocol.md)，通读全文、提取候选并按原有流程提交作者确认。 |
 | 同时处理摘要与结论 | 复用同一份全文阅读记录和证据表；分别读取上述对应流程。结论先确认核心判断，摘要从共同证据中选择最必要的发现。结论的候选确认不自动成为摘要交付的前置条件。 |
 
-仅提到“四辩”且未说明章节时，依据当前材料和请求判断；仍不明确再问要处理摘要、结论还是两者。
+仅提到“四辩”且未说明章节时，依据当前材料和请求判断；仍不明确时再核实要处理的部分。
 
 ## 共同的证据与表达原则
 
@@ -41,6 +42,7 @@ description: "Use when asked to use Closing Speaker or 四辩, or when drafting,
 - 支持起草、修改、压缩、核查及用户明确要求的双语输出。默认英文摘要与英文关键词；用户要求中文或双语时遵照执行。双语事实及主张强度一致。
 - 组织为“具体问题 → 研究目的 → 必要方法 → 主要发现及关键证据 → 文章价值”，期刊规定的结构按要求映射。
 - 结果通常按“核心发现 → 决定性比较 → 必要条件或进一步认识”展开；只使用论证所需部分。中心洞见不超过三项，优先保留一至两项，不凑数量。
+- **把指标变化译成读者能理解的结果。** 面向熟悉研究问题、未必熟悉指标的读者，写清比较了什么、哪些对象受到影响，以及结果怎样改变科学判断或实际决策。几个数值说明同一发现时，只留判断幅度所需的证据。改用日常频率时，保留原来的分母、观察单位和比较条件。
 - **最后一句表达这篇文章的 value：这些发现带来了什么具体认识、能力或用途。** 由前文结果支撑，与开头问题对应，不仅重复研究动作。计划性研究标明预期贡献，不能把计划写成完成的结果。
 - 摘要写作直接完成内部证据核对，不套用结论模式的 3–4 条目标或候选确认步骤。修改和压缩先核查现有主张。
 - 默认交付摘要、关键词和作者用的一致性核对记录。只要正文时先给干净文本，不强制展示中间选材表，仍完成内部核对。

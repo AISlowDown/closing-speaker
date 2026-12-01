@@ -71,14 +71,13 @@ Organize selected results in the order needed to understand the discovery:
 
 Use only the parts needed for the paper; this sequence is not a three-result quota. Select by explanatory contribution rather than figure order or the number of analyses performed.
 
-Each Results sentence should express a substantive observation. Terms identify what was studied; numbers substantiate the observation. Avoid substituting a sequence of method names, metric names, experimental factors, or isolated values for a finding.
+Write for a reader who knows the research problem but may be unfamiliar with its metrics. Express each main result as an observation about the people, samples, or system studied. Identify the comparison and explain how it changes what the reader can conclude or decide. When several scores support one finding, keep the quantitative evidence needed to judge its magnitude or precision. When two measures answer different questions, explain that distinction in the language of the problem.
 
 As a diagnostic, temporarily remove numbers and abbreviations. The sentence should still communicate a specific relationship, difference, pattern, or change. If it reduces to “good performance” or “important results,” identify the substantive finding before restoring its supporting evidence. This check does not justify dropping decisive quantitative evidence from the final abstract.
 
-Illustration only, with no empirical claim intended:
+For a detector study with similar mean AUROC under two selection rules and a higher false-positive rate under the second, the wording “Leak recordings were about as likely to score above nonleak recordings under either rule. Under the second rule, a larger share of nonleak recordings triggered an alarm” conveys both the ranking result and its consequence at the alarm threshold. A claim about inspection workload would need evidence linking alarms to inspections.
 
-- Inventory: “Accuracy, recall, F1, and AUC were evaluated across label budgets, noise levels, and feature combinations.”
-- Finding: “Under limited labeling, the proposed method retained leak-detection sensitivity, with its advantage over the baseline increasing as the label budget decreased.” Add the verified comparison that best supports this statement when the manuscript establishes it.
+A familiar frequency can help readers judge size. If the verified mean recall is 18%, “on average, fewer than one in five leak recordings triggered an alarm” keeps the denominator, observational unit, and averaging visible. Apply the same checks to rounding, comparisons, and any uncertainty that affects the interpretation.
 
 ## Article-Type Routing
 

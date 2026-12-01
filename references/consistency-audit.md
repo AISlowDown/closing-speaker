@@ -84,7 +84,8 @@ Check the abstract as a connected argument in addition to checking individual st
 - Selected findings directly answer the primary question and substantiate the central contribution.
 - Results proceed from the main finding to decisive support and any condition needed to understand it.
 - Method names, indicators, and numbers have a clear explanatory role. A list of analyses or values does not substitute for a finding.
-- With numbers and abbreviations temporarily removed, Results sentences still communicate specific observations. The final text retains decisive quantitative evidence and its interpretation context.
+- Read each main result from the perspective of someone familiar with the problem but new to the metric. Could they say what happened, to whom or what, and why the comparison matters? If their only answer is that a score moved, translate it into the observed outcome and check the interpretation against the evidence.
+- Test what each retained number adds. Keep decisive magnitudes and uncertainty, and consolidate scores that repeat the same finding. For a plain-language frequency, check the numerator, denominator, observed unit, aggregation, and rounding against the source. Distinguish measured outcomes from projected consequences.
 - Negative findings and conditions whose omission would change the conclusion remain visible.
 - The final sentence identifies the paper's specific scientific, methodological, or practical value, connects to the opening problem, and follows from inspected results. Audit it as a Conclusion or Implication using the statement-level record. Generic importance claims and unsupported promised benefits require revision. For an incomplete study, check that the value is explicitly expected.
 
