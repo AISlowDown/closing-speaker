@@ -89,6 +89,8 @@ Use Background → Objective → Methods → Results → Conclusion. The abstrac
 
 Use Background → Review objective and scope → Search or synthesis method → Main synthesis findings → Implications. Distinguish corpus patterns from author interpretation. Do not claim systematic or comprehensive coverage unless the documented search supports it.
 
+A review abstract separates the consequence that makes the assessment matter from the limitation that makes a synthesis necessary. Name the outcome or decision that an ordinary measure misses, then identify the specific difference in scope, evidence, or metrics that prevents direct comparison or application. State a synthesis finding or concrete capability rather than listing manuscript sections. Distinguish a proposed framework from demonstrated performance. Keep future directions brief and leave the practical or scientific contribution clear at the close.
+
 ### Methods or Framework Paper
 
 Use Problem → Objective → Proposed method or framework → Validation evidence → Added capability and boundary. A proposed framework alone is not a validated improvement.

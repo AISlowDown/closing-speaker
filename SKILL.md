@@ -9,6 +9,7 @@ description: "Use when asked to use Closing Speaker or 四辩, or when drafting,
 
 - For this user's newly authored or revised academic prose, do not use first-person plural `We/we`, `our`, `ours` or `ourselves`. Name the study, model, analysis or research object as the subject, or use appropriate passive voice. Vary the subject rather than repeatedly opening with `This study`.
 - In paper and thesis titles, headings, abstracts, body text, captions and supplementary prose, use statements or descriptive noun phrases instead of interrogative or rhetorical questions. Express a research question as a specific objective, unresolved relationship or evidence gap without presuming its answer. Descriptive titles need not assert a result.
+- Express research gaps, objectives, findings and implications as direct statements. Revise embedded questions as well as sentences with question marks. Use `识别优先补强地区` / `identify priority areas for reinforcement` in place of `识别哪些地区需要补强` / `identify which areas need reinforcement`. Name the referent of vague `那些`. Check `哪些`, `那些`, `如何`, `怎样`, `是否`, `which`, `how` and `whether` for this phrasing in authored text.
 - Keep editing labels such as `疑问句转陈述句` out of the finished manuscript. Deliver the revised wording directly; put any requested explanation outside the manuscript.
 - Before delivery, check the authored prose for whole-word first-person forms and question-form sentences or headings, including `?` and `？`. Preserve verbatim quotations, reviewer comments, verified reference or official titles, code, mathematical notation and formal names such as `Weibull`. Internal planning questions and necessary questions to the user remain available. Apply these conventions over conflicting generic voice advice in imported references or templates.
 
@@ -41,6 +42,7 @@ description: "Use when asked to use Closing Speaker or 四辩, or when drafting,
 
 - 支持起草、修改、压缩、核查及用户明确要求的双语输出。默认英文摘要与英文关键词；用户要求中文或双语时遵照执行。双语事实及主张强度一致。
 - 组织为“具体问题 → 研究目的 → 必要方法 → 主要发现及关键证据 → 文章价值”，期刊规定的结构按要求映射。
+- A review abstract separates the consequence that makes the assessment matter from the limitation that makes a synthesis necessary. Name the outcome or decision that an ordinary measure misses, then identify the specific difference in scope, evidence, or metrics that prevents direct comparison or application. State a synthesis finding or concrete capability rather than listing manuscript sections. Distinguish a proposed framework from demonstrated performance. Keep future directions brief and leave the practical or scientific contribution clear at the close.
 - 结果通常按“核心发现 → 决定性比较 → 必要条件或进一步认识”展开；只使用论证所需部分。中心洞见不超过三项，优先保留一至两项，不凑数量。
 - **把指标变化译成读者能理解的结果。** 面向熟悉研究问题、未必熟悉指标的读者，写清比较了什么、哪些对象受到影响，以及结果怎样改变科学判断或实际决策。几个数值说明同一发现时，只留判断幅度所需的证据。改用日常频率时，保留原来的分母、观察单位和比较条件。
 - **最后一句表达这篇文章的 value：这些发现带来了什么具体认识、能力或用途。** 由前文结果支撑，与开头问题对应，不仅重复研究动作。计划性研究标明预期贡献，不能把计划写成完成的结果。
