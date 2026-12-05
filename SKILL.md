@@ -55,7 +55,7 @@ description: "Use when asked to use Closing Speaker or 四辩, or when drafting,
 - 核心研究判断以 3–4 条为目标，证据不足时如实减少。超过四条时展示全部候选并提供压缩方案。数量指判断，不是句子或段落。
 - 作者确认后，按“具体问题 → 简要方法 → 核心判断及必要证据 → 综合贡献 → 独立的研究局限与未来方向段（2–3 项）”写作。已确认的决定直接沿用；用户明确要求跳过确认、直接写作时按其指示执行。
 - **控制单段篇幅**：Conclusion 正文单段不超过 150 词；若超过 150 词，按逻辑自然分段（例如将“问题/方法与核心结论”拆成两段，或将综合贡献单独收束），避免大段文字墙。
-- 只处理摘要的请求不触发结论确认流程；同时处理两者也不扩大其他章节的编辑范围。结论的综合贡献收束主要发现；随后**单设一段直接交代本研究本身（数据、方法、口径或范围）的 2–3 条局限（study-level limitations，而非仅针对某条发现的限定）及其一一对应的未来研究方向（future directions）**，与摘要末句 value 的位置要求区分。
+- 只处理摘要的请求不触发结论确认流程；同时处理两者也不扩大其他章节的编辑范围。结论的综合贡献收束主要发现；随后**单设一段直接交代本研究本身（数据、方法、口径或范围）的 2–3 条局限（study-level limitations，而非仅针对某条发现的限定）及其一一对应的未来研究方向（future directions）**，与摘要末句 value 的位置要求区分。该段采用固定开篇句式自然引出局限（英文如 `"Despite these findings, this study remains subject to several limitations, including ..."` 或 `"Nevertheless, this study is constrained by several limitations, including ..."`；中文如“尽管取得了上述发现，本研究仍存在若干局限，包括……”），随后逐条给出对应的未来研究方向。
 
 ## 交付前核对
 
